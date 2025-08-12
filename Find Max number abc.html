@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tìm số lớn nhất trong ba số</title>
+  </head>
+  <body>
+    <script>
+      let a = parseInt(prompt("Hãy nhập số a: "));
+      let b = parseInt(prompt("Hãy nhập số b: "));
+      let c = parseInt(prompt("Hãy nhập số c: "));
+
+      function findMax(a, b, c) {
+        return Math.max(a, b, c);
+      }
+      let max = findMax(a, b, c);
+      alert("Số lớn nhất là " + max);
+    </script>
+  </body>
+</html>

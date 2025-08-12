@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tính tổng dãy số</title>
+</head>
+<body>
+    <script>
+         let daySo = [-9,-8,-5,-3,-2,0,2,3,5,6];
+    let tong = 0;
+
+    for (let i = 0; i < daySo.length; i++) {
+      if (daySo[i] > 0) {
+        tong += daySo[i];
+      }
+    }
+
+    document.write("Tổng các số dương trong dãy là: " + tong);
+    </script>
+</body>
+</html>
